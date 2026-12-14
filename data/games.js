@@ -157,6 +157,6 @@ window.GAMES = [
     desc:"Switch 2 build of Emerald NX: a 3D voxel overworld, HD battles, following Pokémon and day/night at 60 fps with sound, built for kaiHEN. Needs your own Emerald ROM. Tested on firmware 23.0.1.", tags:["Voxel 3D"], stars:0, updated:"2026-12-02", verified:false },
   { id:"jak-and-daxter", cover:"assets/covers/jak-and-daxter.jpg", title:"Jak and Daxter Trilogy (OpenGOAL)", type:"decomp", platform:"PS2", status:"wip", author:"CL0SSIFY", url:"https://github.com/CL0SSIFY/jak-S2",
     desc:"Switch 2 port of OpenGOAL, the decompilation and recompilation of Jak 1, 2 and 3, with a deko3D rendering backend. Beta releases cover all three games. Needs your own PS2 ISOs.", tags:["AI-assisted"], stars:3, updated:"2026-12-05", verified:false },
-  { id:"orange-box", cover:"assets/covers/orange-box.jpg", title:"The Orange Box (HL2, Episodes, TF2)", type:"port", platform:"PC", status:"wip", author:"Bryce4643", url:"https://github.com/Bryce4643/TheOrangeBoxNX2",
+  { id:"orange-box", cover:"assets/covers/orange-box.jpg", title:"The Orange Box (HL2, Episodes, TF2)", type:"port", platform:"PC", status:"playable", author:"Bryce4643", url:"https://github.com/Bryce4643/TheOrangeBoxNX2",
     desc:"Half-Life 2, Episode One, Episode Two and Team Fortress 2 behind an Orange Box style game-select menu with live backgrounds and trailers. Fork of NaGaa95's hl2_nx; TF2 hands off to tf2_nx. Bring your own game files.", tags:["Menu"], stars:0, updated:"2026-12-14", verified:false }
 ];
