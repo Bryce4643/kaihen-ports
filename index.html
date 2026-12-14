@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kaiHEN Ports — Recomps, Decomps &amp; Ports for Switch 2</title>
+<meta name="description" content="A community index of game ports, static recompilations and decompilation projects that run natively on Nintendo Switch 2 via kaiHEN.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#">
+      <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="url(#g)"/><path d="M10 8v16M10 16l8-8M10 16l8 8" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff4d6d"/><stop offset="1" stop-color="#7c5cff"/></linearGradient></defs></svg>
+      <span>kaiHEN <b>Ports</b></span>
+    </a>
+    <nav>
+      <a href="#library">Library</a>
+      <a href="#submit">Submit</a>
+      <a href="#about">About</a>
+      <a id="repoLink" class="btn ghost small" href="#" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Nintendo Switch 2 · kaiHEN</p>
+    <h1>Games that were never meant<br>for Switch 2 — <span class="grad">now running on it.</span></h1>
+    <p class="lead">A curated index of native ports, static recompilations and decompilation projects built specifically for Switch 2 homebrew. No PC-only recomps.</p>
+    <div class="stats" id="stats"></div>
+    <a class="btn primary" href="#library">Browse the library</a>
+    <a class="btn ghost" href="#submit">Submit a project</a>
+  </div>
+</section>
+
+<main class="wrap">
+  <section id="library">
+    <div class="toolbar">
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Search games, authors, platforms…" autocomplete="off">
+      </div>
+      <select id="sort" aria-label="Sort">
+        <option value="title">Sort: A–Z</option>
+        <option value="stars">Sort: Most starred</option>
+        <option value="updated">Sort: Recently updated</option>
+        <option value="status">Sort: Most playable</option>
+      </select>
+      <div class="seg" id="view" role="group" aria-label="View">
+        <button data-v="cards" class="on" title="Cards">▦</button>
+        <button data-v="list" title="List">☰</button>
+      </div>
+    </div>
+
+    <div class="chips" id="typeChips"></div>
+    <div class="chips sub" id="platChips"></div>
+    <p class="count" id="count"></p>
+
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden>
+      <p>No matches. Know one that's missing? <a href="#submit">Submit it →</a></p>
+    </div>
+  </section>
+
+  <section id="submit" class="panel">
+    <h2>Submit a project</h2>
+    <p class="muted">Made a port, recomp or decomp for Switch 2 — or found one that isn't listed? Send it in. Submissions go to the maintainer for review before anything is added.</p>
+    <form id="form" novalidate>
+      <div class="row">
+        <label>Game title *<input name="title" required placeholder="e.g. Gravity Rush 2"></label>
+        <label>Type *
+          <select name="type" required>
+            <option value="">Choose…</option>
+            <option>Recomp</option><option>Decomp</option><option>Port</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Project link (GitHub) *<input name="url" type="url" required placeholder="https://github.com/user/repo"></label>
+        <label>Original platform<input name="platform" placeholder="PS4, PS Vita, Xbox 360, PC…"></label>
+      </div>
+      <label>Notes<textarea name="notes" rows="4" placeholder="Status, how to install, anything reviewers should know. If you'd rather share files than a link, say so here and we'll follow up."></textarea></label>
+      <label class="check"><input type="checkbox" name="mine"> I'm the author of this project</label>
+      <label class="check"><input type="checkbox" name="s2" required> It targets <b>Switch 2 / kaiHEN</b> (not a PC-only recomp)</label>
+      <div class="actions">
+        <button class="btn primary" type="submit">Send submission</button>
+        <span id="formMsg" class="muted"></span>
+      </div>
+    </form>
+  </section>
+
+  <section id="about" class="panel">
+    <h2>About</h2>
+    <p>This is a community index of games ported, recompiled or decompiled for <b>Nintendo Switch 2 running kaiHEN</b>. Every entry links to its upstream repository; this site hosts no game files or copyrighted assets. Projects generally require you to supply your own legally obtained copy of the game.</p>
+    <p class="muted">Cover art is loaded from Steam's public CDN where a game has a Steam listing; everything else gets a generated cover. Not affiliated with Nintendo, Sony, Rockstar, Activision or any publisher.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">kaiHEN Ports · community-maintained · <span id="updated"></span></div></footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="x" id="mx" aria-label="Close">✕</button>
+    <div id="mbody"></div>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="data/games.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

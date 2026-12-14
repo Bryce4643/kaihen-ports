@@ -1,0 +1,39 @@
+name: Submit a project
+description: Suggest a Switch 2 / kaiHEN port, recomp or decomp for the list
+title: "[Submission] "
+labels: ["submission"]
+body:
+  - type: input
+    id: title
+    attributes: { label: Game title }
+    validations: { required: true }
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Recomp, Decomp, Port]
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes:
+      label: Project link
+      placeholder: https://github.com/user/repo
+    validations: { required: true }
+  - type: input
+    id: platform
+    attributes:
+      label: Original platform
+      placeholder: PS4, PS Vita, Xbox 360, PC...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Status, install notes, anything the reviewer should know.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: It targets Switch 2 / kaiHEN (not a PC-only recomp)
+          required: true
+        - label: I'm the author of this project
