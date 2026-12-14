@@ -131,5 +131,5 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
   .panel{padding:22px}
 }
 
-.legend{display:flex;gap:6px 22px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:12px 0 0}
+.legend{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:13px;margin:12px 0 0}
 .legend i.dot{margin-right:6px}.legend b{color:var(--text);font-weight:600;margin-right:4px}
