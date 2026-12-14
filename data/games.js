@@ -67,7 +67,7 @@ window.GAMES = [
     desc:"Recompile of the existing reVC Switch 1 port for Switch 2 with libounce replacing libnx and OunceVK providing OpenGL/EGL. librw renderer, OpenAL audio.", stars:1, updated:"2026-11-15", verified:false },
   { id:"perfect-dark", cover:"assets/covers/perfect-dark.jpg", title:"Perfect Dark", type:"decomp", platform:"N64", status:"playable", author:"OverkillLabs3", url:"https://github.com/OverkillLabs3/perfectdark-switch2",
     desc:"Built from the Perfect Dark PC port with an OpenGL ES renderer on the ounce-devkit. Not a Switch 1 build run on Switch 2. 120 fps; supply your own USA .z64 ROM.", tags:["120 fps"], stars:2, updated:"2026-11-19", verified:false },
-  { id:"smash-melee", cover:"assets/covers/smash-melee.jpg", title:"Super Smash Bros. Melee", type:"decomp", platform:"GameCube", status:"wip", author:"Prlxd", url:"https://github.com/Prlxd/melee-switch2-port",
+  { id:"smash-melee", cover:"assets/covers/smash-melee.jpg", title:"Super Smash Bros. Melee", type:"decomp", platform:"GameCube", status:"playable", author:"Prlxd", url:"https://github.com/Prlxd/melee-switch2-port",
     desc:"Runs natively under kaiHEN with 20XX Tournament Edition built in and Slippi online (beta v0.9.5). Based on melee-unlocked. Needs an NTSC-U 1.02 ISO.", stars:6, updated:"2026-11-28", verified:false },
   { id:"mmu", cover:"assets/covers/mmu.jpg", title:"Mega Man Unlimited", type:"decomp", platform:"PC", status:"experimental", author:"mysterypaintwo", url:"https://github.com/mysterypaintwo/MMURecomp",
     desc:"Portable C++ reimplementation of the 2015 fangame with a Switch 2 build. The current loop is a debug harness while the real game flow is recovered.", stars:1, updated:"2026-11-25", verified:false },
