@@ -152,5 +152,9 @@ window.GAMES = [
   { id:"chocolate-doom", cover:"assets/covers/chocolate-doom.jpg", title:"DOOM (Chocolate Doom)", type:"port", platform:"PC", status:"wip", author:"kurumuz", url:"https://github.com/kurumuz/chocolate-doom-nx",
     desc:"Chocolate Doom for Switch and Switch 2, rendering at 1920x1080 with OpenGL ES, built with the ounce-devkit.", stars:3, updated:"2026-11-14", verified:false },
   { id:"lego-star-wars-tcs", cover:"assets/covers/lego-star-wars-tcs.jpg", title:"LEGO Star Wars: The Complete Saga", type:"port", platform:"Android", status:"experimental", author:"AlvaroEPena", url:"https://github.com/AlvaroEPena/lswtcs_sx2",
-    desc:"Native Switch 2 adaptation of the Android build (2.0.2.02) based on NaGaa95's lswtcs_nx. Tested on firmware 23.0.1 with kaiHEN 20261117.1.", stars:2, updated:"2026-11-20", verified:false }
+    desc:"Native Switch 2 adaptation of the Android build (2.0.2.02) based on NaGaa95's lswtcs_nx. Tested on firmware 23.0.1 with kaiHEN 20261117.1.", stars:2, updated:"2026-11-20", verified:false },
+  { id:"pokemon-emerald", cover:"assets/covers/pokemon-emerald.jpg", title:"Pokémon Emerald (Emerald NX)", type:"port", platform:"GBA", status:"wip", author:"WolfThatMoos", url:"https://github.com/WolfThatMoos/emerald-nx",
+    desc:"Switch 2 build of Emerald NX: a 3D voxel overworld, HD battles, following Pokémon and day/night at 60 fps with sound, built for kaiHEN. Needs your own Emerald ROM. Tested on firmware 23.0.1.", tags:["Voxel 3D"], stars:0, updated:"2026-12-02", verified:false },
+  { id:"jak-and-daxter", cover:"assets/covers/jak-and-daxter.jpg", title:"Jak and Daxter Trilogy (OpenGOAL)", type:"decomp", platform:"PS2", status:"wip", author:"CL0SSIFY", url:"https://github.com/CL0SSIFY/jak-S2",
+    desc:"Switch 2 port of OpenGOAL, the decompilation and recompilation of Jak 1, 2 and 3, with a deko3D rendering backend. Beta releases cover all three games. Needs your own PS2 ISOs.", tags:["AI-assisted"], stars:3, updated:"2026-12-05", verified:false }
 ];

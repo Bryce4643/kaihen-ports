@@ -28,6 +28,7 @@ const TERMS = {
   "nfs-mw": "Need for Speed: Most Wanted", "cod-aw": "Call of Duty: Advanced Warfare",
   "wind-waker-hd": "The Legend of Zelda: The Wind Waker HD", "smash-melee": "Super Smash Bros. Melee",
   "junkbot": "Junkbot", "mmu": "Mega Man Unlimited", "gta-v": "Grand Theft Auto V",
+  "pokemon-emerald": "Pokemon Emerald", "jak-and-daxter": "Jak and Daxter: The Precursor Legacy",
   "mario-kart-wii": "Mario Kart Wii", "twilight-princess": "The Legend of Zelda: Twilight Princess", "dkc-2-3": "Donkey Kong Country 2: Diddy's Kong Quest",
   "sm64-alo": "Super Mario 64", "metroid-zero-mission": "Metroid: Zero Mission", "sonic-3-air": "Sonic 3 A.I.R.", "srb2": "Sonic Robo Blast 2",
   "ring-racers": "Dr. Robotnik's Ring Racers", "starbound": "Starbound", "openrct2": "RollerCoaster Tycoon 2", "cave-story": "Cave Story",
