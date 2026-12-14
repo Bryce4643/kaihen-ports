@@ -6,5 +6,8 @@ window.SITE = {
 
   // Optional: paste a Formspree (https://formspree.io) endpoint like "https://formspree.io/f/xxxxxxx"
   // to ALSO receive submissions by email without users needing a GitHub account.
-  formEndpoint: ""
+  formEndpoint: "",
+
+  // How many community 👍 votes a game needs to count as "Community-confirmed".
+  confirmVotes: 3
 };

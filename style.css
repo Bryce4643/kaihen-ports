@@ -133,3 +133,14 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 
 .legend{display:flex;flex-direction:column;gap:4px;color:var(--muted);font-size:13px;margin:12px 0 0}
 .legend i.dot{margin-right:6px}.legend b{color:var(--text);font-weight:600;margin-right:4px}
+
+/* community votes */
+.vote{margin-left:8px;color:var(--green);font-weight:600}
+.chip.conf{border-color:rgba(61,220,151,.5);color:var(--green)}
+.chip.conf.on{background:var(--green);border-color:var(--green);color:#06281a}
+.votebox{margin-top:18px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:rgba(61,220,151,.06)}
+.votebox>div{margin-bottom:10px}
+.votebox .btn.ghost{margin:0 0 8px;border-color:rgba(61,220,151,.55)}
+.votebox p{font-size:12.5px;margin:0}
+.confd{background:var(--green);color:#06281a;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:1px}
+.grid.list .meta .vote{margin-left:12px}

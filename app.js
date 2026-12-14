@@ -8,7 +8,7 @@
 
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const state = { q: "", type: "all", plat: "all", sort: "title", view: "cards" };
+  const state = { q: "", type: "all", plat: "all", sort: "title", view: "cards", confirmed: "0" };
 
   // deterministic gradient per title for games without cover art
   function gradient(t) {
@@ -39,14 +39,38 @@
     img.outerHTML = `<span class="glyph">${esc(t[0])}</span><span class="t">${esc(t)}</span>`;
   }, true);
 
+  // ---- community playability votes: 👍 reactions on each game's "Playability" GitHub issue ----
+  const MIN_VOTES = CFG.confirmVotes || 3;
+  const votes = {}, issueUrl = {};
+  const votesOf = (g) => votes[g.id] || 0;
+  const voteLink = (g) => issueUrl[g.id] || `https://github.com/${CFG.repo}/issues?q=label%3Aplayability+${encodeURIComponent(g.title)}`;
+  async function loadVotes() {
+    if (!CFG.repo) return;
+    const KEY = "kaihen-votes-v1";
+    let data;
+    try { const c = JSON.parse(localStorage.getItem(KEY) || "null"); if (c && Date.now() - c.t < 5 * 60e3) data = c.d; } catch {}
+    if (!data) {
+      try {
+        const r = await fetch(`https://api.github.com/repos/${CFG.repo}/issues?labels=playability&state=open&per_page=100`, { headers: { Accept: "application/vnd.github+json" } });
+        if (!r.ok) throw 0;
+        data = (await r.json()).map((i) => ({ id: (i.body || "").match(/<!-- game:([\w-]+) -->/)?.[1], n: i.reactions?.["+1"] || 0, url: i.html_url })).filter((x) => x.id);
+        try { localStorage.setItem(KEY, JSON.stringify({ t: Date.now(), d: data })); } catch {}
+      } catch { return; } // offline or rate-limited: the site simply shows no counts
+    }
+    data.forEach((x) => { votes[x.id] = x.n; issueUrl[x.id] = x.url; });
+    render();
+  }
+
   function visible() {
     const q = state.q.trim().toLowerCase();
     let list = GAMES.filter((g) =>
       (state.type === "all" || g.type === state.type) &&
+      (state.confirmed !== "1" || votesOf(g) >= MIN_VOTES) &&
       (state.plat === "all" || g.platform === state.plat) &&
       (!q || [g.title, g.author, g.platform, g.desc, g.type].join(" ").toLowerCase().includes(q)));
     const s = state.sort;
     list.sort((a, b) =>
+      s === "votes" ? votesOf(b) - votesOf(a) || a.title.localeCompare(b.title) :
       s === "stars" ? (b.stars || 0) - (a.stars || 0) :
       s === "updated" ? String(b.updated || "").localeCompare(String(a.updated || "")) :
       s === "status" ? STATUS_RANK[a.status || "unknown"] - STATUS_RANK[b.status || "unknown"] || a.title.localeCompare(b.title) :
@@ -59,7 +83,9 @@
     const pc = { all: GAMES.length };
     GAMES.forEach((g) => { tc[g.type] = (tc[g.type] || 0) + 1; if (g.platform) pc[g.platform] = (pc[g.platform] || 0) + 1; });
     const chip = (kind, key, label, n) => `<button class="chip${state[kind] === key ? " on" : ""}" data-k="${kind}" data-v="${esc(key)}">${esc(label)}<i>${n}</i></button>`;
-    $("#typeChips").innerHTML = chip("type", "all", "All", tc.all) + Object.keys(TYPES).filter((t) => tc[t]).map((t) => chip("type", t, TYPES[t] + "s", tc[t])).join("");
+    const nConf = GAMES.filter((g) => votesOf(g) >= MIN_VOTES).length;
+    const confChip = `<button class="chip conf${state.confirmed === "1" ? " on" : ""}" data-k="confirmed" data-v="${state.confirmed === "1" ? "0" : "1"}" title="Games with ${MIN_VOTES}+ community votes saying it runs well">👍 Community-confirmed<i>${nConf}</i></button>`;
+    $("#typeChips").innerHTML = chip("type", "all", "All", tc.all) + Object.keys(TYPES).filter((t) => tc[t]).map((t) => chip("type", t, TYPES[t] + "s", tc[t])).join("") + confChip;
     const plats = Object.keys(pc).filter((k) => k !== "all").sort((a, b) => pc[b] - pc[a]);
     $("#platChips").innerHTML = chip("plat", "all", "Any original platform", pc.all) + plats.map((p) => chip("plat", p, p, pc[p])).join("");
   }
@@ -73,7 +99,7 @@
         ${coverHTML(g, true)}
         <div class="meta">
           <h3>${esc(g.title)}</h3>
-          <p><span><span class="dot ${g.status || ""}"></span>${STATUS[g.status || "unknown"]}</span><span>${esc(g.platform || "")}</span></p>
+          <p><span><span class="dot ${g.status || ""}"></span>${STATUS[g.status || "unknown"]}</span><span>${esc(g.platform || "")}${votesOf(g) ? `<span class="vote" title="Community votes: runs well">👍 ${votesOf(g)}</span>` : ""}</span></p>
           <span class="lt ${g.type}">${TYPES[g.type]}</span>
         </div>
       </button>`).join("");
@@ -98,6 +124,11 @@
           <p>${esc(g.desc || "No description yet.")}</p>
           <dl>${rows.map((r) => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl>
           <a class="btn primary" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+          <div class="votebox">
+            <div><b>👍 ${votesOf(g)}</b> ${votesOf(g) === 1 ? "player says" : "players say"} it runs well${votesOf(g) >= MIN_VOTES ? ` <span class="confd">Community-confirmed</span>` : ""}</div>
+            <a class="btn ghost" href="${esc(voteLink(g))}" target="_blank" rel="noopener noreferrer">✅ It runs well for me</a>
+            <p class="muted">Opens this game's report page on GitHub. Click the 👍 on the first post (needs a free GitHub account; one vote each). Crashes? Leave a comment there.</p>
+          </div>
           ${REVIEW && !g.verified ? `<div class="warn">Not yet verified by the maintainer. ${esc(g.note || "")}</div>` : ""}
           <p class="muted" style="font-size:13px;margin-top:16px">You need your own legally obtained copy of the game. No game files are hosted here.</p>
         </div>
@@ -148,4 +179,5 @@
   });
 
   render();
+  loadVotes();
 })();
