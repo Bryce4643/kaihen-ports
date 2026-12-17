@@ -57,8 +57,11 @@ window.GAMES = [
   { id:"ff7", cover:"assets/covers/ff7.jpg", title:"Final Fantasy VII", type:"recomp", platform:"PC", status:"wip", author:"zakthompson", url:"https://github.com/zakthompson/ff7-recomp-nx",
     desc:"Switch 2 port of bhuiyah's ff7-recomp-android with full on-device 7th Heaven mod support. The recompilation runs on your own computer, then the result is copied to the Switch via SD or FTP.", stars:0, updated:"2026-12-16", verified:false,
     note:"Status not stated in the submission; set to WIP. Confirm." },
-  { id:"ratchet-and-clank", cover:"assets/covers/ratchet-and-clank.jpg", title:"Ratchet and Clank 1 & 2", type:"recomp", platform:"PS2", status:"wip", author:"LananaHWP", url:"https://github.com/LananaHWP/OpenRAC-NS2-",
-    desc:"OpenRAC for Switch 2, with an installer in the releases. Needs your own ISOs; Ratchet and Clank 3 is being added.", stars:0, updated:"2026-12-17", verified:false,
+  { id:"ratchet-and-clank-1", cover:"assets/covers/ratchet-and-clank-1.jpg", title:"Ratchet & Clank", type:"recomp", platform:"PS2", status:"wip", author:"LananaHWP", url:"https://github.com/LananaHWP/OpenRAC-NS2-",
+    desc:"OpenRAC for Switch 2 (Ratchet & Clank); one installer in the releases covers Ratchet & Clank 1 and 2. Needs your own ISOs; Ratchet and Clank 3 is being added.", stars:0, updated:"2026-12-17", verified:false,
+    note:"Submitted as Port/Recomp and status not stated; confirm type and status." },
+  { id:"ratchet-and-clank-2", cover:"assets/covers/ratchet-and-clank-2.jpg", title:"Ratchet & Clank 2", type:"recomp", platform:"PS2", status:"wip", author:"LananaHWP", url:"https://github.com/LananaHWP/OpenRAC-NS2-",
+    desc:"OpenRAC for Switch 2 (Ratchet & Clank 2); one installer in the releases covers Ratchet & Clank 1 and 2. Needs your own ISOs; Ratchet and Clank 3 is being added.", stars:0, updated:"2026-12-17", verified:false,
     note:"Submitted as Port/Recomp and status not stated; confirm type and status." },
 
   // ---------- DECOMPS ----------
