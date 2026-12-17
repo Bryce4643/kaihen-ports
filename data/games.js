@@ -6,7 +6,7 @@
 // Fields: id, title, type ("recomp" | "decomp" | "port"), platform (original platform of the game),
 //         status ("playable" | "wip" | "experimental"), author, url, desc, steamAppId (optional, for cover art),
 //         cover (optional image URL, overrides steam), tags, stars, updated, verified, note (reviewer note).
-window.GAMES_UPDATED = "2026-12-13";
+window.GAMES_UPDATED = "2026-12-17";
 window.GAMES = [
   // ---------- RECOMPS ----------
   { id:"gta-v", cover:"assets/covers/gta-v.jpg", title:"Grand Theft Auto V", type:"recomp", platform:"Xbox 360", status:"wip", author:"itsPLK", url:"https://github.com/itsPLK/fastcars-recomp-nx2", steamAppId:271590,
@@ -50,6 +50,17 @@ window.GAMES = [
   { id:"fallout-3", cover:"assets/covers/fallout-3.jpg", title:"Fallout 3", type:"recomp", platform:"PC", status:"wip", author:"Bugel", url:"https://github.com/Bugel/fo3Ounce", steamAppId:22300,
     desc:"Same recompiler and platform layer as fnvOunce, applied to Fallout3.exe. v1.11; GOG copy preferred.", stars:2, updated:"2026-12-07", verified:false },
 
+  { id:"mb-world-racing", cover:"assets/covers/mb-world-racing.jpg", title:"Mercedes-Benz World Racing", type:"recomp", platform:"PC", status:"playable", author:"Stef-ZT", url:"https://github.com/Stef-ZT/nx2-mercedesworldracing",
+    desc:"Static recompilation of the PC version (1.1.7 or 1.1.6) with a platform layer for Windows, Direct3D 8 (via Vulkan/OunceVK), DirectSound and DirectInput. Career, split screen, menus and saving work; 60 fps at 1080p in single-player. Beta 0.2.0, needs your own game.", stars:0, updated:"2026-12-15", verified:false },
+  { id:"test-drive-unlimited", cover:"assets/covers/test-drive-unlimited.jpg", title:"Test Drive Unlimited", type:"recomp", platform:"PC", status:"playable", author:"Stef-ZT", url:"https://github.com/Stef-ZT/nx2-testdriveunlimited",
+    desc:"Static recompilation of the PC version (1.66A) with a platform layer for Windows, Direct3D 9 (via Vulkan/OunceVK), DirectSound and DirectInput. Free roam, races, shops and saving work at ~40-45 fps (1080p). Offline only; beta 0.1.1, needs your own game and key.", stars:0, updated:"2026-12-15", verified:false },
+  { id:"ff7", cover:"assets/covers/ff7.jpg", title:"Final Fantasy VII", type:"recomp", platform:"PC", status:"wip", author:"zakthompson", url:"https://github.com/zakthompson/ff7-recomp-nx",
+    desc:"Switch 2 port of bhuiyah's ff7-recomp-android with full on-device 7th Heaven mod support. The recompilation runs on your own computer, then the result is copied to the Switch via SD or FTP.", stars:0, updated:"2026-12-16", verified:false,
+    note:"Status not stated in the submission; set to WIP. Confirm." },
+  { id:"ratchet-and-clank", cover:"assets/covers/ratchet-and-clank.jpg", title:"Ratchet and Clank 1 & 2", type:"recomp", platform:"PS2", status:"wip", author:"LananaHWP", url:"https://github.com/LananaHWP/OpenRAC-NS2-",
+    desc:"OpenRAC for Switch 2, with an installer in the releases. Needs your own ISOs; Ratchet and Clank 3 is being added.", stars:0, updated:"2026-12-17", verified:false,
+    note:"Submitted as Port/Recomp and status not stated; confirm type and status." },
+
   // ---------- DECOMPS ----------
   { id:"bo1", cover:"assets/covers/bo1.jpg", title:"Call of Duty: Black Ops", type:"decomp", platform:"PC", status:"playable", author:"HDErick", url:"https://github.com/HDErick/OpenBLOPS-NX", steamAppId:42700,
     desc:"OpenBLOPS: source reconstruction of Black Ops. Campaign, Multiplayer and Zombies (base game and DLC maps) are playable, with a community server browser and bots. Made with NaGaa95.", stars:58, updated:"2026-12-11", verified:false,
@@ -68,6 +79,10 @@ window.GAMES = [
     desc:"Runs natively under kaiHEN with 20XX Tournament Edition built in and Slippi online (beta v0.9.5). Based on melee-unlocked. Needs an NTSC-U 1.02 ISO.", stars:6, updated:"2026-11-28", verified:false },
   { id:"mmu", cover:"assets/covers/mmu.jpg", title:"Mega Man Unlimited", type:"decomp", platform:"PC", status:"experimental", author:"mysterypaintwo", url:"https://github.com/mysterypaintwo/MMURecomp",
     desc:"Portable C++ reimplementation of the 2015 fangame with a Switch 2 build. The current loop is a debug harness while the real game flow is recovered.", stars:1, updated:"2026-11-25", verified:false },
+
+  { id:"mario-strikers-charged", cover:"assets/covers/mario-strikers-charged.jpg", title:"Mario Strikers Charged", type:"decomp", platform:"Wii", status:"wip", author:"HDErick", url:"https://github.com/HDErick/recharged-nx2",
+    desc:"Switch 2 port of the Mario Strikers Charged decompilation. Game files go in /switch/recharged/game/.", stars:0, updated:"2026-12-15", verified:false,
+    note:"Status not stated in the submission; set to WIP. Confirm." },
 
   // ---------- PORTS ----------
   { id:"minecraft-java", cover:"assets/covers/minecraft-java.jpg", title:"Minecraft: Java Edition", type:"port", platform:"PC", status:"playable", author:"OverkillLabs3", url:"https://github.com/OverkillLabs3/horizon-nx2",
@@ -117,6 +132,12 @@ window.GAMES = [
   { id:"dragons-crown", cover:"assets/covers/dragons-crown.jpg", title:"Dragon's Crown Pro", type:"port", platform:"PS4", status:"experimental", author:"mikeydislog", url:"https://github.com/mikeydislog/dragons-crown-pro-nx2",
     desc:"Setup and build guide for running Dragon's Crown Pro on Switch 2 under kaiHEN (title takeover), using Mesa shader compilation and Box64 ARM64 translation.", tags:["Guide"], stars:0, updated:"2026-12-12", verified:false,
     note:"This is a guide, not source for a port; check what it actually builds before listing." },
+
+  { id:"rpg-maker-sw2", cover:"assets/covers/rpg-maker-sw2.jpg", title:"RPG Maker MV, MZ, VX Ace / VX / XP and WOLF RPG Editor", type:"port", platform:"PC", status:"wip", author:"TEXI0N", url:"https://github.com/TEXI0N/SW2RPGMGL",
+    desc:"Runs games made with RPG Maker MV, MZ, VX Ace, VX and XP, plus WOLF RPG Editor, on Switch 2. See the repository for details.", stars:0, updated:"2026-12-16", verified:false,
+    note:"Status not stated in the submission; set to WIP. Confirm." },
+  { id:"lethal-company", cover:"assets/covers/lethal-company.jpg", title:"Lethal Company", type:"port", platform:"PC", status:"experimental", author:"RobinVRL", url:"https://github.com/RobinVRL/LethalCompany-Switch2",
+    desc:"Experimental Switch 2 port. Most shaders don't work yet, and you have to download the GitHub project and set it up yourself.", stars:0, updated:"2026-12-16", verified:false },
 
   // ---------- ADDED FROM switch2homebrew.com/?category=ports (review these) ----------
   { id:"mario-kart-wii", cover:"assets/covers/mario-kart-wii.jpg", title:"Mario Kart Wii (KaiKart)", type:"recomp", platform:"Wii", status:"wip", author:"6rimson", url:"https://github.com/6rimson/KaiKart",
