@@ -164,7 +164,7 @@ window.GAMES = [
   { id:"ac-city-folk", cover:"assets/covers/ac-city-folk.jpg", title:"Animal Crossing: City Folk", type:"port", platform:"Wii", status:"wip", author:"cosmicbrownieabuser", url:"https://github.com/cosmicbrownieabuser/suitcase-switch",
     desc:"Switch 2 port of Animal Crossing: City Folk (suitcase-switch). See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
     note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
-  { id:"pokemon-fulldex", title:"Pokémon Fulldex", type:"port", platform:"PC", status:"wip", author:"mamesj", url:"https://github.com/mamesj/fulldex",
+  { id:"pokemon-fulldex", cover:"assets/covers/pokemon-fulldex.jpg", title:"Pokémon Fulldex", type:"port", platform:"PC", status:"wip", author:"mamesj", url:"https://github.com/mamesj/fulldex",
     desc:"Switch 2 port of the Pokémon Fulldex fan game. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
     note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
   { id:"acgc", cover:"assets/covers/acgc.jpg", title:"Animal Crossing (GameCube)", type:"port", platform:"GameCube", status:"wip", author:"digdat0", url:"https://github.com/digdat0/ACGC-Switch-Port",
