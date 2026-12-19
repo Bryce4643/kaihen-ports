@@ -6,7 +6,7 @@
 // Fields: id, title, type ("recomp" | "decomp" | "port"), platform (original platform of the game),
 //         status ("playable" | "wip" | "experimental"), author, url, desc, steamAppId (optional, for cover art),
 //         cover (optional image URL, overrides steam), tags, stars, updated, verified, note (reviewer note).
-window.GAMES_UPDATED = "2026-12-17";
+window.GAMES_UPDATED = "2026-12-19";
 window.GAMES = [
   // ---------- RECOMPS ----------
   { id:"gta-v", cover:"assets/covers/gta-v.jpg", title:"Grand Theft Auto V", type:"recomp", platform:"Xbox 360", status:"wip", author:"itsPLK", url:"https://github.com/itsPLK/fastcars-recomp-nx2", steamAppId:271590,
@@ -63,6 +63,19 @@ window.GAMES = [
   { id:"ratchet-and-clank-2", cover:"assets/covers/ratchet-and-clank-2.jpg", title:"Ratchet & Clank 2", type:"recomp", platform:"PS2", status:"wip", author:"LananaHWP", url:"https://github.com/LananaHWP/OpenRAC-NS2-",
     desc:"OpenRAC for Switch 2 (Ratchet & Clank 2); one installer in the releases covers Ratchet & Clank 1 and 2. Needs your own ISOs; Ratchet and Clank 3 is being added.", stars:0, updated:"2026-12-17", verified:false,
     note:"Submitted as Port/Recomp and status not stated; confirm type and status." },
+
+  { id:"mw2", cover:"assets/covers/mw2.jpg", title:"Call of Duty: Modern Warfare 2 (MW2SW2)", type:"recomp", platform:"Xbox 360", status:"wip", author:"brendongl", url:"https://github.com/brendongl/mw2sw2",
+    desc:"Native Switch 2 (kaiHEN) build of MW2NX, kyokoxdev's static recompilation of the Xbox 360 version (TU6), made with ounce-devkit (libounce + OunceVK). Multiplayer is playable on firmware 23.0.1: main menu, split screen with up to 13 bots, full Team Deathmatch. Campaign builds but is untested. Build from source with your own disc.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Submitted as issue #83. Multiplayer playable, campaign untested and frame rate unmeasured, so set to WIP; confirm." },
+  { id:"pso-ep1-2-plus", cover:"assets/covers/pso-ep1-2-plus.jpg", title:"Phantasy Star Online Episode I & II Plus", type:"recomp", platform:"GameCube", status:"wip", author:"FurryLilManChild", url:"https://github.com/FurryLilManChild/PSOPlus-nx",
+    desc:"Switch 2 port of Phantasy Star Online Episode I & II Plus. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"ffxiii", cover:"assets/covers/ffxiii.jpg", title:"Final Fantasy XIII", type:"recomp", platform:"PS3", status:"wip", author:"recomp-nx", url:"https://github.com/recomp-nx/fnxf_xiii",
+    desc:"Switch 2 recompilation of Final Fantasy XIII. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"mgr-revengeance", cover:"assets/covers/mgr-revengeance.jpg", title:"Metal Gear Rising: Revengeance (Murasama)", type:"recomp", platform:"Xbox 360", status:"wip", author:"RAM-1EL", url:"https://github.com/RAM-1EL/murasama/releases/tag/v1.1.0",
+    desc:"Murasama: Switch 2 port of Metal Gear Rising: Revengeance, release v1.1.0. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
 
   // ---------- DECOMPS ----------
   { id:"bo1", cover:"assets/covers/bo1.jpg", title:"Call of Duty: Black Ops", type:"decomp", platform:"PC", status:"playable", author:"HDErick", url:"https://github.com/HDErick/OpenBLOPS-NX", steamAppId:42700,
@@ -141,6 +154,22 @@ window.GAMES = [
     note:"Status not stated in the submission; set to WIP. Confirm." },
   { id:"lethal-company", cover:"assets/covers/lethal-company.jpg", title:"Lethal Company", type:"port", platform:"PC", status:"experimental", author:"RobinVRL", url:"https://github.com/RobinVRL/LethalCompany-Switch2",
     desc:"Experimental Switch 2 port. Most shaders don't work yet, and you have to download the GitHub project and set it up yourself.", stars:0, updated:"2026-12-16", verified:false },
+
+  { id:"pokemon-luminescent-platinum", cover:"assets/covers/pokemon-luminescent-platinum.jpg", title:"Pokémon Luminescent Platinum", type:"port", platform:"NDS", status:"wip", author:"Panic0916", url:"https://github.com/Panic0916/lumi-switch2-fix/releases/latest",
+    desc:"Switch 2 build of the Pokémon Luminescent Platinum fan game. Needs your own files; see the latest release for details.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"btd5", cover:"assets/covers/btd5.jpg", title:"Bloons Tower Defense 5", type:"port", platform:"PC", status:"wip", author:"ChanseyIsTheBest", url:"https://github.com/ChanseyIsTheBest/btd5_nx/tree/main",
+    desc:"Switch 2 port of Bloons Tower Defense 5. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"ac-city-folk", cover:"assets/covers/ac-city-folk.jpg", title:"Animal Crossing: City Folk", type:"port", platform:"Wii", status:"wip", author:"cosmicbrownieabuser", url:"https://github.com/cosmicbrownieabuser/suitcase-switch",
+    desc:"Switch 2 port of Animal Crossing: City Folk (suitcase-switch). See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"pokemon-fulldex", title:"Pokémon Fulldex", type:"port", platform:"PC", status:"wip", author:"mamesj", url:"https://github.com/mamesj/fulldex",
+    desc:"Switch 2 port of the Pokémon Fulldex fan game. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
+  { id:"acgc", cover:"assets/covers/acgc.jpg", title:"Animal Crossing (GameCube)", type:"port", platform:"GameCube", status:"wip", author:"digdat0", url:"https://github.com/digdat0/ACGC-Switch-Port",
+    desc:"Switch 2 port of the GameCube Animal Crossing. See the repository for details and setup.", stars:0, updated:"2026-12-19", verified:false,
+    note:"Added from the maintainer's list; no description or status was provided. Confirm status, platform and type." },
 
   // ---------- ADDED FROM switch2homebrew.com/?category=ports (review these) ----------
   { id:"mario-kart-wii", cover:"assets/covers/mario-kart-wii.jpg", title:"Mario Kart Wii (KaiKart)", type:"recomp", platform:"Wii", status:"wip", author:"6rimson", url:"https://github.com/6rimson/KaiKart",
