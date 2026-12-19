@@ -67,13 +67,13 @@ window.GAMES = [
   { id:"mw2", cover:"assets/covers/mw2.jpg", title:"Call of Duty: Modern Warfare 2 (MW2SW2)", type:"recomp", platform:"Xbox 360", status:"wip", author:"brendongl", url:"https://github.com/brendongl/mw2sw2",
     desc:"Native Switch 2 (kaiHEN) build of MW2NX, kyokoxdev's static recompilation of the Xbox 360 version (TU6), made with ounce-devkit (libounce + OunceVK). Multiplayer is playable on firmware 23.0.1: main menu, split screen with up to 13 bots, full Team Deathmatch. Campaign builds but is untested. Build from source with your own disc.", stars:0, updated:"2026-12-19", verified:false,
     note:"Submitted as issue #83. Multiplayer playable, campaign untested and frame rate unmeasured, so set to WIP; confirm." },
-  { id:"pso-ep1-2-plus", cover:"assets/covers/pso-ep1-2-plus.jpg", title:"Phantasy Star Online Episode I & II Plus", type:"recomp", platform:"GameCube", status:"playable", author:"FurryLilManChild", url:"https://github.com/FurryLilManChild/PSOPlus-nx",
+  { id:"pso-ep1-2-plus", cover:"assets/covers/pso-ep1-2-plus.jpg", title:"Phantasy Star Online Episode I & II Plus", type:"recomp", platform:"GameCube", status:"wip", author:"FurryLilManChild", url:"https://github.com/FurryLilManChild/PSOPlus-nx",
     desc:"Static recompilation of the USA revision 2 release (GPOE8P): the PowerPC code is translated to C and compiled for the Switch, not emulated. Offline play and online play on the Schtserv community server, with optional 16:9 widescreen, a CPU clock menu, and RVZ images converted on the console. v1.1.1. Needs your own disc image.", stars:0, updated:"2026-12-01", verified:false,
     note:"README targets Atmosphère on Switch; confirm Switch 2 / kaiHEN support is explicit." },
   { id:"ffxiii", cover:"assets/covers/ffxiii.jpg", title:"Final Fantasy XIII", type:"recomp", platform:"Xbox 360", status:"wip", author:"recomp-nx", url:"https://github.com/recomp-nx/fnxf_xiii",
     desc:"Static recompilation of the Xbox 360 release, with a settings menu for handheld and docked: 30 or 60 fps, up to 1080p, MSAA and FSR, language packs and achievements. About half the game holds 30 fps at stock handheld clocks. Needs your own game discs.", stars:0, updated:"2026-12-19", verified:false,
     note:"README says Nintendo Switch; confirm Switch 2 / kaiHEN support is explicit." },
-  { id:"mgr-revengeance", cover:"assets/covers/mgr-revengeance.jpg", title:"Metal Gear Rising: Revengeance (Murasama)", type:"recomp", platform:"Xbox 360", status:"playable", author:"RAM-1EL", url:"https://github.com/RAM-1EL/murasama/releases/tag/v1.1.0",
+  { id:"mgr-revengeance", cover:"assets/covers/mgr-revengeance.jpg", title:"Metal Gear Rising: Revengeance (Murasama)", type:"recomp", platform:"Xbox 360", status:"wip", author:"RAM-1EL", url:"https://github.com/RAM-1EL/murasama/releases/tag/v1.1.0",
     desc:"Murasama: Switch 2 homebrew for kaiHEN, a port of mgr-nx-deko (a ReXGlue static recompilation of the Xbox 360 game). Draws through drako3d or OunceVK and holds a steady 60 fps about 95% of the time in handheld mode. Base and DLC builds; v1.1.0. Needs your own game.", stars:0, updated:"2026-12-19", verified:false },
 
   // ---------- DECOMPS ----------
@@ -154,7 +154,7 @@ window.GAMES = [
   { id:"lethal-company", cover:"assets/covers/lethal-company.jpg", title:"Lethal Company", type:"port", platform:"PC", status:"experimental", author:"RobinVRL", url:"https://github.com/RobinVRL/LethalCompany-Switch2",
     desc:"Experimental Switch 2 port. Most shaders don't work yet, and you have to download the GitHub project and set it up yourself.", stars:0, updated:"2026-12-16", verified:false },
 
-  { id:"pokemon-luminescent-platinum", cover:"assets/covers/pokemon-luminescent-platinum.jpg", title:"Pokémon Luminescent Platinum", type:"port", platform:"Switch", status:"playable", author:"Panic0916", url:"https://github.com/Panic0916/lumi-switch2-fix/releases/latest",
+  { id:"pokemon-luminescent-platinum", cover:"assets/covers/pokemon-luminescent-platinum.jpg", title:"Pokémon Luminescent Platinum", type:"port", platform:"Switch", status:"wip", author:"Panic0916", url:"https://github.com/Panic0916/lumi-switch2-fix/releases/latest",
     desc:"Unofficial patcher that makes Luminescent Platinum (Team Luminescent's Brilliant Diamond / Shining Pearl romhack) run on a Switch 2 through kaiHEN + NX2 BreRun. Runs straight from the homebrew menu, or can be applied to a game installed on the console. Tested on one setup; AI-assisted.", tags:["AI-assisted"], stars:0, updated:"2026-12-15", verified:false,
     note:"This is a patcher for a Switch 1 romhack, not a Switch 2 build of the game itself. Cover is the hack's Platinum art." },
   { id:"btd5", cover:"assets/covers/btd5.jpg", title:"Bloons Tower Defense 5", type:"port", platform:"Android", status:"wip", author:"ChanseyIsTheBest", url:"https://github.com/ChanseyIsTheBest/btd5_nx/tree/main",
@@ -163,10 +163,10 @@ window.GAMES = [
   { id:"ac-city-folk", cover:"assets/covers/ac-city-folk.jpg", title:"Animal Crossing: City Folk", type:"decomp", platform:"Wii", status:"experimental", author:"cosmicbrownieabuser", url:"https://github.com/cosmicbrownieabuser/suitcase-switch",
     desc:"Experimental Switch port of Animal Crossing: City Folk, built on the cf-decomp decompilation with suitcase, aurora and borealis. LLM-assisted. Needs your own copy of the game; build instructions to come.", tags:["AI-assisted"], stars:0, updated:"2026-12-14", verified:false,
     note:"README targets Switch generally; confirm Switch 2 / kaiHEN support." },
-  { id:"pokemon-fulldex", cover:"assets/covers/pokemon-fulldex.jpg", title:"Pokémon Fulldex", type:"port", platform:"DS", status:"playable", author:"mamesj", url:"https://github.com/mamesj/fulldex",
+  { id:"pokemon-fulldex", cover:"assets/covers/pokemon-fulldex.jpg", title:"Pokémon Fulldex", type:"port", platform:"DS", status:"wip", author:"mamesj", url:"https://github.com/mamesj/fulldex",
     desc:"FullDex: a free launcher that runs your own Pokémon DS and GBA games (plus 3DS games in beta and many ROM hacks) widescreen at 60 fps. Available for PC, Mac, Linux, Android and iOS, with a homebrew build for a modded Switch (720p 3D scenes). Needs your own ROMs.", stars:0, updated:"2026-12-09", verified:false,
     note:"Multi-platform project; Switch is one target. Confirm Switch 2 / kaiHEN support." },
-  { id:"acgc", cover:"assets/covers/acgc.jpg", title:"Animal Crossing (GameCube)", type:"decomp", platform:"GameCube", status:"playable", author:"digdat0", url:"https://github.com/digdat0/ACGC-Switch-Port",
+  { id:"acgc", cover:"assets/covers/acgc.jpg", title:"Animal Crossing (GameCube)", type:"decomp", platform:"GameCube", status:"wip", author:"digdat0", url:"https://github.com/digdat0/ACGC-Switch-Port",
     desc:"Animal Crossing gcNX: the GameCube game running natively on Switch at 60 fps in handheld at stock clocks. Built from the community decompilation, with graphics translated to OpenGL ES. v1.0 beta, fully playable. Needs your own USA disc image (GAFE01). AI-assisted.", tags:["AI-assisted"], stars:0, updated:"2026-12-02", verified:false,
     note:"README targets Atmosphère on Switch; confirm Switch 2 / kaiHEN support is explicit." },
 
