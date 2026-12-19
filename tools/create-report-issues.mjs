@@ -23,7 +23,8 @@ for (const g of ctx.window.GAMES) {
     `👍 **React with a thumbs-up on this post** if it does. One vote per GitHub account; the website shows the total.\n\n` +
     `Hit crashes or bugs? Leave a comment with your firmware version, SD card and what happened so others (and the author) can see.\n\n` +
     `Project: ${g.url}\n\n<!-- game:${g.id} -->`;
-  gh("issue", "create", "--repo", repo, "--title", `Playability: ${g.title}`, "--body", body, "--label", "playability");
+  // REST (not `gh issue create`, which needs GraphQL)
+  gh("api", "-X", "POST", `repos/${repo}/issues`, "-f", `title=Playability: ${g.title}`, "-f", `body=${body}`, "-f", "labels[]=playability");
   console.log("created", g.id);
   await sleep(2500); // stay well under GitHub's secondary rate limits
 }
