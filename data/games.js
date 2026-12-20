@@ -6,7 +6,7 @@
 // Fields: id, title, type ("recomp" | "decomp" | "port"), platform (original platform of the game),
 //         status ("playable" | "wip" | "experimental"), author, url, desc, steamAppId (optional, for cover art),
 //         cover (optional image URL, overrides steam), tags, stars, updated, verified, note (reviewer note).
-window.GAMES_UPDATED = "2026-12-19";
+window.GAMES_UPDATED = "2026-12-20";
 window.GAMES = [
   // ---------- RECOMPS ----------
   { id:"gta-v", cover:"assets/covers/gta-v.jpg", title:"Grand Theft Auto V", type:"recomp", platform:"Xbox 360", status:"wip", author:"itsPLK", url:"https://github.com/itsPLK/fastcars-recomp-nx2", steamAppId:271590,
@@ -74,6 +74,9 @@ window.GAMES = [
     desc:"Gungnir: Switch 2 port of fnxf_xiii, the static recompilation of the Xbox 360 release, running under kaiHEN. Graphics go through drako3d. 60 fps at 720p in handheld, 45-50 fps at 1080p; the first start compiles shaders for about 8 minutes. Tested in short sessions at the start of the game. Needs your own discs (about 17 GB). AI-assisted.", tags:["AI-assisted"], stars:0, updated:"2026-12-20", verified:false },
   { id:"mgr-revengeance", cover:"assets/covers/mgr-revengeance.jpg", title:"Metal Gear Rising: Revengeance (Murasama)", type:"recomp", platform:"Xbox 360", status:"wip", author:"RAM-1EL", url:"https://github.com/RAM-1EL/murasama/releases/tag/v1.1.0",
     desc:"Murasama: Switch 2 homebrew for kaiHEN, a port of mgr-nx-deko (a ReXGlue static recompilation of the Xbox 360 game). Draws through drako3d or OunceVK and holds a steady 60 fps about 95% of the time in handheld mode. Base and DLC builds; v1.1.0. Needs your own game.", stars:0, updated:"2026-12-19", verified:false },
+
+  { id:"fear-2", cover:"assets/covers/fear-2.jpg", title:"F.E.A.R. 2: Project Origin", type:"recomp", platform:"PC", status:"wip", author:"Hostility554", url:"https://github.com/Hostility554/FEAR2-Recomp",
+    desc:"Static recompilation of the PC version (Steam v1.1) from 32-bit x86 to C, compiled natively for Switch 2 homebrew. Direct3D 9 runs through DXVK on Vulkan (OunceVK). Levels, combat, physics, audio and saves work at about 30-35 fps at 1440p; lighting and some effects still have issues. Based on Dirt-2-Recomp. Needs your own copy of the game.", stars:0, updated:"2026-12-20", verified:false },
 
   // ---------- DECOMPS ----------
   { id:"bo1", cover:"assets/covers/bo1.jpg", title:"Call of Duty: Black Ops", type:"decomp", platform:"PC", status:"playable", author:"HDErick", url:"https://github.com/HDErick/OpenBLOPS-NX", steamAppId:42700,
@@ -168,6 +171,9 @@ window.GAMES = [
   { id:"acgc", cover:"assets/covers/acgc.jpg", title:"Animal Crossing (GameCube)", type:"decomp", platform:"GameCube", status:"wip", author:"digdat0", url:"https://github.com/digdat0/ACGC-Switch-Port",
     desc:"Animal Crossing gcNX: the GameCube game running natively on Switch at 60 fps in handheld at stock clocks. Built from the community decompilation, with graphics translated to OpenGL ES. v1.0 beta, fully playable. Needs your own USA disc image (GAFE01). AI-assisted.", tags:["AI-assisted"], stars:0, updated:"2026-12-02", verified:false,
     note:"README targets Atmosphère on Switch; confirm Switch 2 / kaiHEN support is explicit." },
+
+  { id:"space-rangers-hd", cover:"assets/covers/space-rangers-hd.jpg", title:"Space Rangers HD: A War Apart", type:"port", platform:"PC", status:"wip", author:"byizmysh", url:"https://github.com/byizmysh/NX2-SpaceRangersHD",
+    desc:"Unofficial ARM64 port built on SpaceRangersHD_FPC, libounce and OunceVK. The campaign and MatrixGame planetary battles run on the console. Release v0.5 with a setup script; needs your own Steam files (build 20648864, about 2.25 GiB).", stars:0, updated:"2026-12-20", verified:false },
 
   // ---------- ADDED FROM switch2homebrew.com/?category=ports (review these) ----------
   { id:"mario-kart-wii", cover:"assets/covers/mario-kart-wii.jpg", title:"Mario Kart Wii (KaiKart)", type:"recomp", platform:"Wii", status:"wip", author:"6rimson", url:"https://github.com/6rimson/KaiKart",
